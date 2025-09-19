@@ -1,0 +1,6 @@
+@Price_Prediction.Server_HostAddress = http://localhost:5269
+
+GET {{Price_Prediction.Server_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
